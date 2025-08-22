@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sua Bridge Page</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- 🔹 Pixel do Meta Ads -->
+  <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', 'SEU_PIXEL_ID'); 
+    fbq('track', 'PageView');
+  </script>
+  <noscript><img height="1" width="1" style="display:none"
+    src="https://www.facebook.com/tr?id=SEU_PIXEL_ID&ev=PageView&noscript=1"
+  /></noscript>
+  
+  <!-- 🔹 Google Analytics (GA4) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=SEU_ID_ANALYTICS"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'SEU_ID_ANALYTICS');
+  </script>
+</head>
+<body class="bg-gray-100 text-gray-800 flex items-center justify-center min-h-screen">
+  <div class="bg-white shadow-xl rounded-2xl p-8 max-w-lg w-full text-center">
+    
+    <!-- Logo ou imagem -->
+    <img src="https://via.placeholder.com/150" alt="Logo" class="mx-auto mb-6 rounded-full shadow">
+
+    <!-- Headline -->
+    <h1 class="text-3xl font-bold mb-4">Transforme sua saúde agora</h1>
+    <p class="text-lg mb-6">Descubra como ter mais energia, disposição e bem-estar com dicas simples que realmente funcionam.</p>
+
+    <!-- CTA Button -->
+    <a href="https://wa.me/5599999999999" target="_blank"
+       class="bg-green-500 hover:bg-green-600 text-white font-semibold py-3 px-6 rounded-xl shadow-lg transition">
+      Quero receber no WhatsApp
+    </a>
+
+    <!-- Aviso pequeno -->
+    <p class="text-sm text-gray-500 mt-6">100% gratuito • Sem spam</p>
+  </div>
+</body>
+</html>
